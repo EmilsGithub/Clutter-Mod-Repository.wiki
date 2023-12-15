@@ -1,5 +1,3 @@
-# Mobs
-
 ## Butterflies
 
 ## Chameleons
