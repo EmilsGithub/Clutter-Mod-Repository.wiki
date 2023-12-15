@@ -11,12 +11,6 @@
 
 ### Potion Effects
 
-## Vulnerability
-
-## Meltdown
-
-## Shimmer
-
 ### Enchantments
 
 ### Misc
