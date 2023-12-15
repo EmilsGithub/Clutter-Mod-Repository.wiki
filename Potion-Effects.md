@@ -1,5 +1,3 @@
-# Potion Effects
-
 ## Vulnerability
 
 ## Meltdown
