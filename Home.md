@@ -9,7 +9,13 @@
 
 ### Worldgen
 
-### Effects
+### Potion Effects
+
+## Vulnerability
+
+## Meltdown
+
+## Shimmer
 
 ### Enchantments
 
