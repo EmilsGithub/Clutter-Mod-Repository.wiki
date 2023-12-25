@@ -4,6 +4,9 @@ Butterflies have 19 different variants.
 * 16 Variants for the Overworld which are all 16 colors commonly used by Minecraft.
 * 3 Variants for The Nether which include: Warped, Crimson and Soul.
 
+### Breeding
+When Breeding Butterflies, one of the parents will try to find a suitable space under a leaf or wart block to place a Cocoon on. After some time a new Butterfly with a random variant, depending on the biome, will hatch from it.
+
 ### Spawning
 * Butterflies Spawn in groups of 2 to 4.
 * The Overworld variants spawn in: Flower Forests, Sunflower Plans, Meadows and Cherry Groves.
