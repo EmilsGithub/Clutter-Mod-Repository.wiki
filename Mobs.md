@@ -13,6 +13,18 @@ Butterflies have 19 different variants.
 Butterflies do not drop anything, they can be picked up with bottles, which can be used to relocate them or for the process of making "Butterfly Elytra".
 
 ## Chameleons
+### Taming
+Chameleons are Tameable and Breedable with Thornbloom Pears.
+
+### Breeding
+When Breeding Chameleons, their offspring will chose to sit on the back of one of the parents, making them unable to move for that time.
+
+### Spawning
+* Chameleons Spawn in groups of 1 to 2.
+* They spawn in the vanilla biome tag: is_jungle.
+
+### Loot
+Chameleons do not drop anything.
 
 ## Echofins
 
