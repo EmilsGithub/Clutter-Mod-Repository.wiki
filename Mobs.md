@@ -17,7 +17,7 @@ Butterflies do not drop anything, they can be picked up with bottles, which can 
 Chameleons are Tameable and Breedable with Thornbloom Pears.
 
 ### Breeding
-When Breeding Chameleons, their offspring will chose to sit on the back of one of the parents, making them unable to move for that time.
+When Breeding Chameleons, their offspring will chose to sit on top of one of their parents, making them unable to move until they grow up.
 
 ### Spawning
 * Chameleons Spawn in groups of 1 to 2.
