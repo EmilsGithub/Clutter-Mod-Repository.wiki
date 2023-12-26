@@ -1,4 +1,3 @@
-# Mobs
 As of 0.3.0 Clutter adds Mobs.<br><br>
 
 There is a config setting for mob spawning which will enable/disable all Clutter mob spawns.<br>
