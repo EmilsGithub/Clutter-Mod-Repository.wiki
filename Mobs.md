@@ -141,7 +141,7 @@ Beavers can be bred with any Sapling.
 <summary>Capybaras</summary>
 
 ## Capybaras
-Capybaras are very friendly mobs which will never attack you back, the opposite in fact as they will heal any nearby mobs during night-time when they are sleeping.
+Capybaras are very friendly mobs which will never attack you back. Quite the opposite in fact as they will heal any nearby mobs during night-time when they are sleeping. Actually they can sleep through almost anything it seems.
 
 ### Taming
 Capybaras can be tamed with Melon Slices.
