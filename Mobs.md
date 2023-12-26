@@ -13,7 +13,7 @@ All of the current Mobs can be found in their respective drop down menu below.
 
 ### Variants
 Butterflies have 19 different variants.
-* 16 Variants for the Overworld which are all 16 colors commonly used by Minecraft.
+* 16 Variants for the Overworld which are all 16 colours commonly used by Minecraft.
 * 3 Variants for The Nether which include: Warped, Crimson and Soul.
 
 ### Breeding
@@ -35,7 +35,7 @@ Butterflies do not drop anything, they can be picked up with bottles, which can 
 ## Chameleons
 
 ### Taming
-Chameleons are Tamable and Breedable with Thornbloom Pears.
+Chameleons are Tameable and Breedable with Thornbloom Pears.
 
 ### Breeding
 When Breeding Chameleons, their offspring will choose to sit on top of one of their parents, making them unable to move until they grow up.
@@ -141,7 +141,7 @@ Beavers can be bred with any Sapling.
 <summary>Capybaras</summary>
 
 ## Capybaras
-Capybaras are very friendly mobs which will never attack you back, the opposite in fact as they will heal any nearby mobs during nighttime when they are sleeping.
+Capybaras are very friendly mobs which will never attack you back, the opposite in fact as they will heal any nearby mobs during night-time when they are sleeping.
 
 ### Taming
 Capybaras can be tamed with Melon Slices.
