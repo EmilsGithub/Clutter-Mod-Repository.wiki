@@ -9,7 +9,7 @@ When Breeding Butterflies, one of the parents will try to find a suitable space 
 
 ### Spawning
 * Butterflies Spawn in groups of 2 to 4.
-* The Overworld variants spawn in: Flower Forests, Sunflower Plans, Meadows and Cherry Groves.
+* The Overworld variants spawn in: Flower Forests, Sunflower PlaIns, Meadows and Cherry Groves.
 * The Nether variants spawn in: Warped Forests, Crimson Forests and Soulsand Valleys.
 
 ### Loot
@@ -17,28 +17,100 @@ Butterflies do not drop anything, they can be picked up with bottles, which can 
 
 ## Chameleons
 ### Taming
-Chameleons are Tameable and Breedable with Thornbloom Pears.
+Chameleons are Tamable and Breedable with Thornbloom Pears.
 
 ### Breeding
-When Breeding Chameleons, their offspring will chose to sit on top of one of their parents, making them unable to move until they grow up.
+When Breeding Chameleons, their offspring will choose to sit on top of one of their parents, making them unable to move until they grow up.
 
 ### Spawning
 * Chameleons Spawn in groups of 1 to 2.
-* They spawn in the vanilla biome tag: is_jungle.
+* They spawn in biomes from the vanilla biome tag: is_jungle.
 
 ### Loot
 Chameleons do not drop anything.
 
 ## Echofins
+### Variants
+Echofins come in two Variants, Levitating and Chorus.
+### Spawning
+Echofins spawn in groups of 1 to 5.
+They spawn in The End, in the biomes marked with the vanilla tag: is_end.
+
+### Loot
+Depending on the variant, Echofins drop either Levitating or Chorus Echofins, which can be eaten raw for Levitation or Random Teleportation respectively, or Cooked for stronger versions of those effects.
 
 ## Mossblooms
+### Variants
+Mossblooms come in two Variants, with and without antlers.
+
+### Breeding
+Mossblooms can be bred with Large Dripleaves.
+
+### Spawning
+* Mossblooms spawn in groups of 1 to 2.
+* They spawn in the Lush Caves biome.
+
+### Loot
+* Raw Venison.
+* Raw Venison Ribs (Higher Drop-Rate for variants without antlers).
+* Mossbloom Antlers.
 
 ## Kiwis
+### Breeding
+Kiwis can be bred with seeds. When bred, one of the parents will try to find a suitable position to place their egg, which will hatch after some time.
+
+### Spawning
+* Kiwis spawn in groups of 2 to 3.
+* They spawn in biomes from the vanilla biome tag: is_jungle.
+
+### Loot
+* Feathers.
+* Very small chance of dropping a Kiwi Fruit.
 
 ## Emperor Penguins
+### Breeding
+Emperor Penguins can be bred with salmon. When bred, one of the parents will try to find a suitable position to place their egg, which will hatch after some time.
+
+### Spawning
+Emperor Penguins spawn in Ice Spikes, Snowy Plains and Snowy Beaches.
+
+### Loot
+* Feathers.
+* Salmon.
 
 ## Beavers
+### Breeding
+Beavers can be bred with any Sapling.
+
+### Spawning
+* Beavers spawn in groups of 2 to 3.
+* They spawn in Rivers.
+
+### Loot
+* Sticks.
+* Logs.
 
 ## Capybaras
+### Taming
+Capybaras can be tamed with Melon Slices.
+
+### Breeding
+Capybaras can be bred with Melons.
+
+### Spawning
+* Capybaras spawn in groups of 3 to 5.
+* They spawn in any Savanna biome included in the vanilla tag "is_savanna".
+
+### Loot
+Capybaras do not drop anything.
 
 ## Crimson Newts
+### Breeding
+Crimson Newts can be bred with Crimson Roots.
+
+### Spawning
+Crimson Newts spawn in groups of 1 to 5.
+They spawn in Crimson Forests.
+
+### Loot
+Crimson Newts do not drop anything.
