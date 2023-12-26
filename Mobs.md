@@ -1,4 +1,8 @@
+<details>
+<summary> Butterflies</summary>
+
 ## Butterflies
+
 ### Variants
 Butterflies have 19 different variants.
 * 16 Variants for the Overworld which are all 16 colors commonly used by Minecraft.
@@ -9,13 +13,19 @@ When Breeding Butterflies, one of the parents will try to find a suitable space 
 
 ### Spawning
 * Butterflies Spawn in groups of 2 to 4.
-* The Overworld variants spawn in: Flower Forests, Sunflower PlaIns, Meadows and Cherry Groves.
+* The Overworld variants spawn in: Flower Forests, Sunflower Plains, Meadows and Cherry Groves.
 * The Nether variants spawn in: Warped Forests, Crimson Forests and Soulsand Valleys.
 
 ### Loot
 Butterflies do not drop anything, they can be picked up with bottles, which can be used to relocate them or for the process of making "Butterfly Elytra".
 
+</details>
+
+<details>
+<summary>Chameleons</summary>
+
 ## Chameleons
+
 ### Taming
 Chameleons are Tamable and Breedable with Thornbloom Pears.
 
@@ -29,6 +39,11 @@ When Breeding Chameleons, their offspring will choose to sit on top of one of th
 ### Loot
 Chameleons do not drop anything.
 
+</details>
+
+<details>
+<summary>Echofins</summary>
+
 ## Echofins
 ### Variants
 Echofins come in two Variants, Levitating and Chorus.
@@ -38,6 +53,11 @@ They spawn in The End, in the biomes marked with the vanilla tag: is_end.
 
 ### Loot
 Depending on the variant, Echofins drop either Levitating or Chorus Echofins, which can be eaten raw for Levitation or Random Teleportation respectively, or Cooked for stronger versions of those effects.
+
+</details>
+
+<details>
+<summary>Mossblooms</summary>
 
 ## Mossblooms
 ### Variants
@@ -55,6 +75,11 @@ Mossblooms can be bred with Large Dripleaves.
 * Raw Venison Ribs (Higher Drop-Rate for variants without antlers).
 * Mossbloom Antlers.
 
+</details>
+
+<details>
+<summary>Kiwis</summary>
+
 ## Kiwis
 ### Breeding
 Kiwis can be bred with seeds. When bred, one of the parents will try to find a suitable position to place their egg, which will hatch after some time.
@@ -67,6 +92,11 @@ Kiwis can be bred with seeds. When bred, one of the parents will try to find a s
 * Feathers.
 * Very small chance of dropping a Kiwi Fruit.
 
+</details>
+
+<details>
+<summary>Emperor Penguins</summary>
+
 ## Emperor Penguins
 ### Breeding
 Emperor Penguins can be bred with salmon. When bred, one of the parents will try to find a suitable position to place their egg, which will hatch after some time.
@@ -77,6 +107,11 @@ Emperor Penguins spawn in Ice Spikes, Snowy Plains and Snowy Beaches.
 ### Loot
 * Feathers.
 * Salmon.
+
+</details>
+
+<details>
+<summary>Beavers</summary>
 
 ## Beavers
 ### Breeding
@@ -89,6 +124,11 @@ Beavers can be bred with any Sapling.
 ### Loot
 * Sticks.
 * Logs.
+
+</details>
+
+<details>
+<summary>Capybaras</summary>
 
 ## Capybaras
 ### Taming
@@ -104,6 +144,11 @@ Capybaras can be bred with Melons.
 ### Loot
 Capybaras do not drop anything.
 
+</details>
+
+<details>
+<summary>Crimson Newts</summary>
+
 ## Crimson Newts
 ### Breeding
 Crimson Newts can be bred with Crimson Roots.
@@ -114,3 +159,5 @@ They spawn in Crimson Forests.
 
 ### Loot
 Crimson Newts do not drop anything.
+
+</details>
