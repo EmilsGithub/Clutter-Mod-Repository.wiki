@@ -141,6 +141,8 @@ Beavers can be bred with any Sapling.
 <summary>Capybaras</summary>
 
 ## Capybaras
+Capybaras are very friendly mobs which will never attack you back, the opposite in fact as they will heal any nearby mobs during nighttime when they are sleeping.
+
 ### Taming
 Capybaras can be tamed with Melon Slices.
 
@@ -160,6 +162,9 @@ Capybaras do not drop anything.
 <summary>Crimson Newts</summary>
 
 ## Crimson Newts
+Crimson Newts are Neutral mobs which will only attack you as revenge, they will do so while making any nearby Crimson Newts attack you too.
+They are naturally immune to fire damage as they are native to The Nether, although they do not have any problems going to other dimensions.
+
 ### Breeding
 Crimson Newts can be bred with Crimson Roots.
 
@@ -169,5 +174,8 @@ Crimson Newts can be bred with Crimson Roots.
 
 ### Loot
 Crimson Newts do not drop anything.
+
+### Misc
+Crimson Newts occasionally grow Crimson Fungi on their backs, which can be harvested with Shears.
 
 </details>
