@@ -1,5 +1,14 @@
+# Mobs
+As of 0.3.0 Clutter adds Mobs.<br><br>
+
+There is a config setting for mob spawning which will enable/disable all Clutter mob spawns.<br>
+All the mobs also have their own spawn option.<br><br>
+
+
+All of the current Mobs can be found in their respective drop down menu below.
+
 <details>
-<summary> Butterflies</summary>
+<summary>Butterflies</summary>
 
 ## Butterflies
 
@@ -47,9 +56,10 @@ Chameleons do not drop anything.
 ## Echofins
 ### Variants
 Echofins come in two Variants, Levitating and Chorus.
+
 ### Spawning
-Echofins spawn in groups of 1 to 5.
-They spawn in The End, in the biomes marked with the vanilla tag: is_end.
+* Echofins spawn in groups of 1 to 5.
+* They spawn in The End, in the biomes marked with the vanilla tag: is_end.
 
 ### Loot
 Depending on the variant, Echofins drop either Levitating or Chorus Echofins, which can be eaten raw for Levitation or Random Teleportation respectively, or Cooked for stronger versions of those effects.
@@ -102,7 +112,8 @@ Kiwis can be bred with seeds. When bred, one of the parents will try to find a s
 Emperor Penguins can be bred with salmon. When bred, one of the parents will try to find a suitable position to place their egg, which will hatch after some time.
 
 ### Spawning
-Emperor Penguins spawn in Ice Spikes, Snowy Plains and Snowy Beaches.
+* Emperor Penguins spawn in groups of 2 to 4.
+* They spawn in Ice Spikes, Snowy Plains and Snowy Beaches.
 
 ### Loot
 * Feathers.
@@ -154,8 +165,8 @@ Capybaras do not drop anything.
 Crimson Newts can be bred with Crimson Roots.
 
 ### Spawning
-Crimson Newts spawn in groups of 1 to 5.
-They spawn in Crimson Forests.
+* Crimson Newts spawn in groups of 1 to 5.
+* They spawn in Crimson Forests.
 
 ### Loot
 Crimson Newts do not drop anything.
