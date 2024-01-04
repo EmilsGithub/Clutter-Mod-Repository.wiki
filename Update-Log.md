@@ -1,5 +1,3 @@
-# Update Logs for all versions can be found below.
-
 ## Update Log - Clutter-0.5.6
 
 **Block**
