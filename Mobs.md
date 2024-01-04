@@ -179,3 +179,26 @@ Crimson Newts do not drop anything.
 Crimson Newts occasionally grow Crimson Fungi on their backs, which can be harvested with Shears.
 
 </details>
+
+<details>
+<summary>Ember Tortoises</summary>
+
+## Ember Tortoises
+Ember Tortoises are Neutral mobs which will only attack you as revenge, they pack quite the punch but don't have much mobility.
+They are naturally immune to fire damage as they are native to The Nether.
+
+### Breeding
+Ember Tortoises can be bred with Fire Charges.
+
+### Spawning
+* Crimson Newts spawn in groups of 1 to 5.
+* They spawn in Basalt Deltas.
+
+### Loot
+* Sulphur.
+* Basalt.
+
+### Misc
+When weakened they will enter a state called "Shielding" where they take reduced damage, are immune to projectiles and set everything living on fire within a small area
+
+</details>
