@@ -1,5 +1,10 @@
 # Clutter-0.5.X
 
+## Update Log - Clutter-0.5.7
+
+**Bugfix**
+- Fixed a bug that was crashing the game.
+
 ## Update Log - Clutter-0.5.6
 **1.20 & 1.20.1**
 
