@@ -52,12 +52,3 @@
 - Onyx Geode
 
 </details>
-
-<details>
-<summary>Biomes</summary>
-
-## Biomes
-
-- Redwood Forest
-
-</details>
