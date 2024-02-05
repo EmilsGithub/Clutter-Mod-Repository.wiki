@@ -56,6 +56,8 @@
 <details>
 <summary>Sniffer Plants</summary>
 
+## Sniffer Plants
+
 - Thornbloom
 - Glowlily
 - Kiwi
