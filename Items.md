@@ -17,7 +17,7 @@ They can be obtained by putting an Elytra in a Smithing Table, together with a B
 
 Hats come in many different types and can all be obtained through crafting.
 
-They can be worn as helmets or, if [Trinkets](https://modrinth.com/mod/trinkets) is installed, in the Hat slot.
+They can be worn in the helmet slot or, if [Trinkets](https://modrinth.com/mod/trinkets) is installed, in the Hat slot.
 
 ## Coins
 
