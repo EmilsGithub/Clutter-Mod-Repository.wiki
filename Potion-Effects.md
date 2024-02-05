@@ -1,3 +1,5 @@
+Clutter currently adds three status effects, they are all listed below.
+
 <details>
 <summary>Vulnerability</summary>
 
