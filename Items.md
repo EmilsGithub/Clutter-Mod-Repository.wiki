@@ -17,11 +17,11 @@ They can be obtained by putting an Elytra in a Smithing Table, together with a B
 
 Hats come in many different types and can all be obtained through crafting.
 
-They can be worn as a helmet or, if Trinkets is installed, in the Hat slot.
+They can be worn as a helmet or, if [Trinkets](https://modrinth.com/mod/trinkets) is installed, in the Hat slot.
 
 ## Coins
 
-Coins are obtained from Coin Pouches or from using the Greed Enchantment.
+Coins are obtained from Coin Pouches or from using the [Greed Enchantment](https://github.com/EmilsGithub/Clutter-Mod-Repository/wiki/Enchantments#greed).
 They currently have no actual use within Clutter other than being able to be crafted into Coin Piles which can be placed. 
 Although some Modpacks do use them as a currency.
 
