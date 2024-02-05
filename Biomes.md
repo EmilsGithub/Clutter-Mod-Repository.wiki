@@ -6,3 +6,8 @@ The biome generation is completely configurable in your clutter.properties file.
 <summary>Redwood Forest</summary>
 
 </details>
+
+<details>
+<summary>Lupine Fields</summary>
+
+</details>
