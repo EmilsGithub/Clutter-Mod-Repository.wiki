@@ -1,15 +1,14 @@
-<details>
-<summary>Ores</summary>
-
 ## Ores
 
-- Silver and Deepslate Silver
-- Basalt Sulphur and Blackstone Sulphur
+### Silver
 
-</details>
+Silver ore can be found in the overworld between y -32 and 32, most abundant at y = 0.<br>
+Mining it will drop 2-4 raw silver, affected by fortune. Silver Ingots can be used for decorative blocks as well as Silver Armor and as an Armor Trim Material.
 
-<details>
-<summary>Foliage</summary>
+### Sulphur
+
+Can be found as ores in Basalt Deltas and in Onyx Geodes which spawn everywhere in The Nether. They spawn evenly, height wise, for the entire Basalt Deltas.<br>
+The ores drop 1-2 Sulphur, which can be increased with Fortune.
 
 ## Foliage
 
@@ -20,20 +19,10 @@
 - Giant Liliy Pads
 - Small Lily Pads
 
-<details>
-<summary>Trees</summary>
-
 ## Trees
 
 - Redwood
 - Kiwi
-
-</details>
-
-</details>
-
-<details>
-<summary>Underwater</summary>
 
 ## Underwater
 
@@ -41,25 +30,13 @@
 - Clams
 - Seashells
 
-</details>
-
-<details>
-<summary>Misc</summary>
-
 ## Misc
 
 - Beach Patch
 - Onyx Geode
-
-</details>
-
-<details>
-<summary>Sniffer Plants</summary>
 
 ## Sniffer Plants
 
 - Thornbloom
 - Glowlily
 - Kiwi
-
-</details>
