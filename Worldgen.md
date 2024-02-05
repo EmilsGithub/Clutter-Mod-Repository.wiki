@@ -32,8 +32,9 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 
 ## Misc
 
-- Beach Patch
-- Onyx Geode
+### Beach Patch
+
+### Onyx Geode
 
 ## Sniffer Plants
 
