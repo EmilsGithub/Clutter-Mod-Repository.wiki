@@ -36,5 +36,5 @@ Coins can be compacted into a higher tier by Crafting them in a 2x2 grid, or a l
 
 ### Sulphur
 
-Can be found either in Ore Veins in the Basalt Deltas or in Onyx Geodes in all Nether Biomes.<br>
+Can be found either in [Ore Veins](https://github.com/EmilsGithub/Clutter-Mod-Repository/wiki/Worldgen#sulphur) in the Basalt Deltas or in Onyx Geodes in all Nether Biomes.<br>
 Sulphur can be used on Oxidizable blocks, like Copper, to increase it's Oxidation level.
