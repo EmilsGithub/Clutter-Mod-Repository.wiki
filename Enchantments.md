@@ -8,7 +8,7 @@ Greed gives any item enchanted with it a small(configurable) chance of dropping 
 
 Normally Greed can not be put on items with Looting or Fortune but this too is configurable.
 
-The max level of Necrosis is 3.
+The max level of Greed is 3, giving(by default) a 3% chance of a coin dropping.
 
 </details>
 
