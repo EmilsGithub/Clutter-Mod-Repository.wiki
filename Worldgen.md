@@ -52,3 +52,12 @@
 - Onyx Geode
 
 </details>
+
+<details>
+<summary>Sniffer Plants</summary>
+
+- Thornbloom
+- Glowlily
+- Kiwi
+
+</details>
