@@ -1,4 +1,4 @@
-Clutter add a bunch of different items, below are some that stand out.
+Clutter adds a bunch of different items, below are some that stand out.
 
 ## Food
 
