@@ -19,12 +19,12 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 - Giant Liliy Pads
 - Small Lily Pads
 
-## Trees
+### Trees
 
 - Redwood
 - Kiwi
 
-## Underwater
+### Underwater
 
 - Small Sponges
 - Clams
