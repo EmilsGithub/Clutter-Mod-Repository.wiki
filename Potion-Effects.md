@@ -17,7 +17,7 @@ Vulnerability can be brewed from an Awkward Potion together with Hops.
 
 When the Meltdown effect is about to run out, the Entity affected by it is set ablaze briefly, just before exploding, damaging the Entity as well as any other nearby Entities.
 
-Whether the explosion destroys blocks or not can be configured through the mod's config file.<br><br>
+Whether the explosion destroys blocks or not can be configured through the mod's config file.
 
 Meltdown can be brewed from a Thick Potion together with Sulphur.
 
