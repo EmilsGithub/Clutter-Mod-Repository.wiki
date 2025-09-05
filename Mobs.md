@@ -295,3 +295,8 @@
 ![levitating_echofin](https://github.com/user-attachments/assets/d95aaacf-0a7a-436b-82d0-643526fc0af1)
 
 </details>
+
+## 🦋 Butterfly Elytra
+Butterfly Elytra function identically to vanilla Elytra in terms of flight mechanics, only the patterns of different colors sets them apart. Players can collect and wear 19 different variants, each with its own unique color scheme and aesthetic.
+<img width="1756" height="987" alt="elytra" src="https://github.com/user-attachments/assets/ac188cc0-5552-42e3-a436-561b1c8d4a33" />
+
