@@ -4,7 +4,8 @@
 
 ## 🦌 Mobs:
 ### 🌍 Overworld
-- Beavers
+Beavers
+
 - Booplets
 - Butterflies
 - Capybaras
