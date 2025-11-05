@@ -36,6 +36,7 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 <img width="1366" height="705" alt="2025-11-04_23 59 24" src="https://github.com/user-attachments/assets/dd825186-b9ac-4730-ac3b-a6ef9aaa832d" />
 
 - Kiwi
+<img width="1366" height="705" alt="2025-11-05_00 07 38" src="https://github.com/user-attachments/assets/07fd58ee-bbb9-4132-8716-01bbc185a171" />
 
 ### Underwater
 
