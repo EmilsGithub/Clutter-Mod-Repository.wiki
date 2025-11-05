@@ -44,6 +44,8 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 
 - Small Sponges
 - Clams
+<img width="1366" height="705" alt="2025-11-05_00 22 52" src="https://github.com/user-attachments/assets/560cdf61-a900-446f-aa23-b2aab3208cf7" />
+
 - Seashells
 
 ## Misc
