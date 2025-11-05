@@ -59,5 +59,7 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 
 - Thornbloom
 - Glowlily
+<img width="1366" height="705" alt="2025-11-05_00 29 54" src="https://github.com/user-attachments/assets/870bc36a-5740-498c-8cd9-248d4cc4dda9" />
+
 - Kiwi
 <img width="1366" height="705" alt="2025-11-05_00 27 56" src="https://github.com/user-attachments/assets/95fcdee1-ab0f-4e3a-8a24-38742844955c" />
