@@ -4,7 +4,7 @@
 
 Silver ore can be found in the overworld between y -32 and 32, most abundant at y = 0.<br>
 Mining it will drop 2-4 raw silver, affected by fortune. Silver Ingots can be used for decorative blocks as well as Silver Armor and as an Armor Trim Material.
-
+<img width="1366" height="705" alt="2025-11-04_23 34 58" src="https://github.com/user-attachments/assets/5a90a410-79ec-4c51-a270-647cd1aa68f6" />
 ### Sulphur
 
 Can be found as ores in Basalt Deltas and in Onyx Geodes which spawn everywhere in The Nether. They spawn evenly, height wise, for the entire Basalt Deltas.<br>
