@@ -46,7 +46,8 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 - Clams
 <img width="1366" height="705" alt="2025-11-05_00 22 52" src="https://github.com/user-attachments/assets/560cdf61-a900-446f-aa23-b2aab3208cf7" />
 
-- Seashells
+- Seashell
+<img width="1366" height="705" alt="2025-11-05_00 24 56" src="https://github.com/user-attachments/assets/356f8236-3533-4b45-a97f-bbc7d133be90" />
 
 ## Misc
 
