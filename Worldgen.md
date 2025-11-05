@@ -23,6 +23,7 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 
 - Sculk Mushrooms and Sculk Wall Mushrooms
 <img width="1366" height="705" alt="2025-11-04_23 50 07" src="https://github.com/user-attachments/assets/c5edea7d-0f1b-484c-a920-54f9666e48f5" />
+<img width="1366" height="705" alt="2025-11-05_00 47 11" src="https://github.com/user-attachments/assets/bd024f8d-42fa-4de8-8c07-6e499224fa60" />
 
 - Giant Liliy Pad
 <img width="1366" height="705" alt="2025-11-04_23 53 41" src="https://github.com/user-attachments/assets/a66fe67b-c6d7-4f1c-b44a-09d1520f7fb9" />
