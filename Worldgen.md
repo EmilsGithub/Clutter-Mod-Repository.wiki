@@ -28,6 +28,7 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 <img width="1366" height="705" alt="2025-11-04_23 53 41" src="https://github.com/user-attachments/assets/a66fe67b-c6d7-4f1c-b44a-09d1520f7fb9" />
 
 - Small Lily Pads
+<img width="1366" height="705" alt="2025-11-04_23 57 01" src="https://github.com/user-attachments/assets/d4a11433-0bbb-46ad-90e0-ad0226f62193" />
 
 ### Trees
 
