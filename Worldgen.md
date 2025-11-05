@@ -13,6 +13,8 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 ## Foliage
 
 - Cattails
+<img width="1366" height="705" alt="2025-11-04_23 38 12" src="https://github.com/user-attachments/assets/3f41b0e5-39b4-45c3-a535-4ac7bb13800e" />
+
 - Lush Moss
 - Red and Brown -Wall Mushrooms
 - Sculk Mushrooms and Sculk Wall Mushrooms
