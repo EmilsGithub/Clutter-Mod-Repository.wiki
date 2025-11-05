@@ -58,6 +58,8 @@ The ores drop 1-2 Sulphur, which can be increased with Fortune.
 ## Sniffer Plants
 
 - Thornbloom
+<img width="1366" height="705" alt="2025-11-05_00 31 25" src="https://github.com/user-attachments/assets/00bf5412-3877-4afe-9b2e-521c79a62cdc" />
+
 - Glowlily
 <img width="1366" height="705" alt="2025-11-05_00 29 54" src="https://github.com/user-attachments/assets/870bc36a-5740-498c-8cd9-248d4cc4dda9" />
 
