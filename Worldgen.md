@@ -9,7 +9,7 @@ Mining it will drop 2-4 raw silver, affected by fortune. Silver Ingots can be us
 
 Can be found as ores in Basalt Deltas and in Onyx Geodes which spawn everywhere in The Nether. They spawn evenly, height wise, for the entire Basalt Deltas.<br>
 The ores drop 1-2 Sulphur, which can be increased with Fortune.
-![alt](url)
+(<img width="1366" height="705" alt="2025-11-04_23 27 23" src="https://github.com/user-attachments/assets/511ed20e-9100-4175-9b06-a61a79729be5" />)
 ## Foliage
 
 - Cattails
